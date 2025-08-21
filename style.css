@@ -1,0 +1,22 @@
+.count{
+    background-color: blueviolet;
+    width:40px;
+    text-align: center;
+    border-radius: 30px;
+    margin-left:40px
+}
+.icons{
+    display: flex;
+    gap:20px;
+}
+.icons button{
+    width:30px;
+    border-radius:10px;
+    margin-left:20px;
+}
+
+body{
+    background-color: hotpink;
+    padding:100px;
+    margin-left: 40px;
+}
